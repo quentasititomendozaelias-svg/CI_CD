@@ -9,3 +9,7 @@ def test_sums_2_numeros():
 #git branch -M main
 #git remote add origin ..........
 #git push -u origin main
+
+#git add .
+#git commit -m "mensaje"
+#git push -u origin main
